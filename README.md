@@ -1,2 +1,2 @@
 # helioforest.pages.dev
-Transparency, accountability easy accessible trust worthiness 
+Transparency, accountability easy accessible trust worthiness in making timely physical delivery.
